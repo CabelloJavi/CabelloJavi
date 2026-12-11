@@ -3,7 +3,7 @@
 # 👋 Hi there! I'm Javi
 
 ## 🚀 About Me
-Lead Blockchain and SSI Engineer focused on building scalable, resilient, and future‑ready systems. My work bridges cutting‑edge technologies across **Blockchain**, **Agentic AI**, and **Digital Identity**, always with a strong emphasis on maintainability, performance, and engineering excellence.
+Lead Engineer and SSI Specialist focused on building scalable, resilient, and future‑ready systems. My work bridges cutting‑edge technologies across **Blockchain**, **Agentic AI**, and **Digital Identity**, always with a strong emphasis on maintainability, performance, and engineering excellence.
 
 As a Tech Lead, I have led projects for both fast‑moving startups and large enterprises, designing solutions that balance innovation with operational robustness. I specialize in:
 
